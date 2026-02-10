@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KORE IoT Assistant</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>KORE IoT Voice Assistant</h1>
+      <p>Ask KORE IoT support questions or trigger SIM actions.</p>
+
+      <label for="accountId">Account ID</label>
+      <input id="accountId" placeholder="acct_123" />
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="4" placeholder="How do I activate a SIM?"></textarea>
+
+      <button id="sendBtn">Ask Assistant</button>
+      <section>
+        <h2>Response</h2>
+        <pre id="response"></pre>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
