@@ -31,3 +31,7 @@ Then open `http://localhost:8000`.
 2. Add auth (OIDC/JWT) and account scoping for API actions.
 3. Replace `VoiceService` placeholders with Whisper/Deepgram (STT) and ElevenLabs/Azure Neural TTS.
 4. Add observability (structured logs, traces), policy checks, and audit trails for SIM operations.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
